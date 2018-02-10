@@ -1,6 +1,6 @@
 Each language port of Diff Match Patch uses the [same API](API).  These are the language-specific notes regarding **Dart**.
 
-Before starting, go to the `java` directory, and create an empty sub-directory called `classes`.
+Dart can either be run in the Dart VM, or it may be compiled to JavaScript.  Note that in the latter case, there's already a version of this library natively written in JavaScript.
 
 ### Hello World
 
