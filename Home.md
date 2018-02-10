@@ -11,19 +11,28 @@ operations required for synchronizing plain text.
    * Apply a list of patches onto plain text. Use best-effort to apply patch even when the underlying text doesn't match.
    * [Patch Demo](https://neil.fraser.name/software/diff_match_patch/demos/patch.html)
 
-Currently available in Java, JavaScript, Dart, C++, C#, Objective C, Lua and Python.
+Currently available in C++, C#, Dart, Java, JavaScript, Lua, Objective C, and Python.
 Regardless of language, each library features the same API and the same functionality.
 All versions also have comprehensive test harnesses.
+
+### Topics
+
+* [API](https://github.com/google/diff-match-patch/wiki/API)
+* [Line or Word Diffs](https://github.com/google/diff-match-patch/wiki/Line-or-Word-Diffs)
+* [Plain Text vs. Structured Content](https://github.com/google/diff-match-patch/wiki/Plain-Text-vs.-Structured-Content)
+* [Unidiff](https://github.com/google/diff-match-patch/wiki/Unidiff)
 
 ### Languages
 Although each language port of Diff Match Patch uses the same API, there are some language-specific notes.
 
-* [C#](../Language:-C#)
-* [Dart](../Language:-Dart)
-* [Java](../Language:-Java)
-* [JavaScript](../Language:-JavaScript)
-* [Lua](../Language:-Lua)
-* [Python](../Language:-Python)
+* C++
+* [C#](https://github.com/google/diff-match-patch/wiki/Language:-C%23)
+* [Dart](https://github.com/google/diff-match-patch/wiki/Language:-Dart)
+* [Java](https://github.com/google/diff-match-patch/wiki/Language:-Java)
+* [JavaScript](https://github.com/google/diff-match-patch/wiki/Language:-JavaScript)
+* [Lua](https://github.com/google/diff-match-patch/wiki/Language:-Lua)
+* Objective-C
+* [Python](https://github.com/google/diff-match-patch/wiki/Language:-Python)
 
 ### Algorithms
 This library implements [Myer's diff algorithm](https://neil.fraser.name/writing/diff/myers.pdf) which is generally considered to be the best general-purpose diff. A layer of [pre-diff speedups and post-diff cleanups](https://neil.fraser.name/writing/diff/) surround the diff algorithm, improving both performance and output quality.
