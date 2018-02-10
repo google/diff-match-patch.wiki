@@ -19,7 +19,7 @@ Originally built in 2006 to power Google Docs, this library is now available in 
 * [Line or Word Diffs](https://github.com/google/diff-match-patch/wiki/Line-or-Word-Diffs) - Less detailed diffs.
 * [Plain Text vs. Structured Content](https://github.com/google/diff-match-patch/wiki/Plain-Text-vs.-Structured-Content) - How to deal with data like XML.
 * [Unidiff](https://github.com/google/diff-match-patch/wiki/Unidiff) - The patch serialization format.
-* [Support](https://groups.google.com/forum/#!forum/diff-match-patch)
+* [Support](https://groups.google.com/forum/#!forum/diff-match-patch) - Newsgroup for developers.
 
 ### Languages
 Although each language port of Diff Match Patch uses the same API, there are some language-specific notes.
