@@ -34,6 +34,8 @@ Although each language port of Diff Match Patch uses the same API, there are som
 * Objective-C
 * [Python](https://github.com/google/diff-match-patch/wiki/Language:-Python)
 
+A standardized speed test enables the [relative performance of diffs](https://docs.google.com/spreadsheets/d/1zpZccuBpjMZTvL1nGDMKJc7rWL_m_drF4XKOJvB27Kc/edit#gid=0) in each language to be tracked.
+
 ### Algorithms
 This library implements [Myer's diff algorithm](https://neil.fraser.name/writing/diff/myers.pdf) which is generally considered to be the best general-purpose diff. A layer of [pre-diff speedups and post-diff cleanups](https://neil.fraser.name/writing/diff/) surround the diff algorithm, improving both performance and output quality.
 
