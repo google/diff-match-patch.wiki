@@ -11,16 +11,15 @@ operations required for synchronizing plain text.
    * Apply a list of patches onto plain text. Use best-effort to apply patch even when the underlying text doesn't match.
    * [Patch Demo](https://neil.fraser.name/software/diff_match_patch/demos/patch.html)
 
-Currently available in C++, C#, Dart, Java, JavaScript, Lua, Objective C, and Python.
-Regardless of language, each library features the same API and the same functionality.
-All versions also have comprehensive test harnesses.
+Originally built in 2006 to power Google Docs, this library is now available in C++, C#, Dart, Java, JavaScript, Lua, Objective C, and Python.
 
-### Topics
+### Reference
 
 * [API](https://github.com/google/diff-match-patch/wiki/API) - Common API across all languages.
 * [Line or Word Diffs](https://github.com/google/diff-match-patch/wiki/Line-or-Word-Diffs) - Less detailed diffs.
 * [Plain Text vs. Structured Content](https://github.com/google/diff-match-patch/wiki/Plain-Text-vs.-Structured-Content) - How to deal with data like XML.
 * [Unidiff](https://github.com/google/diff-match-patch/wiki/Unidiff) - The patch serialization format.
+* [Support](https://groups.google.com/forum/#!forum/diff-match-patch)
 
 ### Languages
 Although each language port of Diff Match Patch uses the same API, there are some language-specific notes.
