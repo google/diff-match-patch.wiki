@@ -24,7 +24,7 @@ Originally built in 2006 to power Google Docs, this library is now available in 
 ### Languages
 Although each language port of Diff Match Patch uses the same API, there are some language-specific notes.
 
-* [C++](https://github.com/google/diff-match-patch/wiki/Language:-C)
+* [C++](https://github.com/google/diff-match-patch/wiki/Language:-Cpp)
 * [C#](https://github.com/google/diff-match-patch/wiki/Language:-C%23)
 * [Dart](https://github.com/google/diff-match-patch/wiki/Language:-Dart)
 * [Java](https://github.com/google/diff-match-patch/wiki/Language:-Java)
