@@ -4,7 +4,7 @@ A critical note with Lua is that (unlike most other languages) it does not have 
 
 ```string.len("中国") → 6```
 
-Strings in Lua are treated as a series of bytes, not a series of characters.  This means that the functions in Diff Match Patch may return unexpected and non-printable results as it divides strings at the byte level.
+Strings in Lua are treated as a series of bytes, not a series of characters.  This means that the functions in Diff Match Patch may return unexpected and non-printable results as it splits characters at the byte level.
 
 A side effect of the lack of Unicode support is that the line-mode speedup in diff is not available.
 
