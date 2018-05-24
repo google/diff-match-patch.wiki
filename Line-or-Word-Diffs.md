@@ -9,9 +9,9 @@ Computing a line-mode diff is really easy.
 function diff_lineMode(text1, text2) {
   var dmp = new diff_match_patch();
   var a = dmp.diff_linesToChars_(text1, text2);
-  var lineText1 = a[0];
-  var lineText2 = a[1];
-  var lineArray = a[2];
+  var lineText1 = a.chars1;
+  var lineText2 = a.chars2;
+  var lineArray = a.lineArray;
   var diffs = dmp.diff_main(lineText1, lineText2, false);
   dmp.diff_charsToLines_(diffs, lineArray);
   return diffs;
