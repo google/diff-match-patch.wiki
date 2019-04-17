@@ -27,4 +27,4 @@ Unit tests can be performed from the `dart/tests` directory by executing `dart D
 
 Speed test for diff can be performed from the `dart/tests` directory by executing `dart SpeedtestVM.dart`.
 
-Alternatively, the speed test can be compiled to JavaScript.  Go to the `dart/tests` directory and execute `dart2js --out=Speedtest.dart.js Speedtest.dart`, then open `dart/tests/Speedtest.html` in a browser.
+Alternatively, the speed test can be compiled to JavaScript.  Go to the `dart/tests` directory and execute `dart2js -O4 --out=Speedtest.dart.js Speedtest.dart`, then open `dart/tests/Speedtest.html` in a browser.
